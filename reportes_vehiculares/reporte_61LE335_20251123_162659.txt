@@ -1,0 +1,20 @@
+
+============================================================
+REPORTE VEHICULAR - VÍA EXPRESA DE PERÚ
+============================================================
+
+DATOS DEL VEHÍCULO:
+- Placa: 61LE335
+- Tipo: Moto
+- Fecha/Hora: 2025-11-23 16:26:58
+- Ubicación: Vía Expresa de Perú
+
+ESTADO DE CIRCULACIÓN:
+
+⚠️ INFRACCIÓN DETECTADA
+- Tipo: Circulación de motocicletas prohibida en Vía Expresa
+- Multa estimada: S/ 440.00 (Art. 198 - Reglamento Nacional de Tránsito)
+- Puntos de penalización: 20 puntos
+- Observación: El vehículo circula en horario restringido según su placa
+
+============================================================

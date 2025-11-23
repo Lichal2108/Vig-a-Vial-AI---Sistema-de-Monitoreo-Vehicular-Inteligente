@@ -1,0 +1,20 @@
+
+============================================================
+REPORTE VEHICULAR - VÍA EXPRESA DE PERÚ
+============================================================
+
+DATOS DEL VEHÍCULO:
+- Placa: 30E48816
+- Tipo: Camion
+- Fecha/Hora: 2025-11-23 16:41:03
+- Ubicación: Vía Expresa de Perú
+
+ESTADO DE CIRCULACIÓN:
+
+⚠️ INFRACCIÓN DETECTADA
+- Tipo: Circulación de camiones prohibida en horario de alta congestión (6:00-10:00 y 16:00-21:00)
+- Multa estimada: S/ 440.00 (Art. 198 - Reglamento Nacional de Tránsito)
+- Puntos de penalización: 20 puntos
+- Observación: El vehículo circula en horario restringido según su placa
+
+============================================================
